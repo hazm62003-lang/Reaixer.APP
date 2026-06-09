@@ -1,0 +1,3985 @@
+.Container {
+    width: 80%;
+    margin-top: 20px;
+    margin-right: 270px;
+}
+body {
+    direction: rtl;
+    margin: 0%;
+    background-color: #F9FAFB;
+}
+/* Start-Sidebar */
+.Sidebar {
+    background-color: #FFFFFF;
+    border-left: solid black 1px;
+    position: fixed;
+    width: 250px;
+    height: 100vh;
+}
+
+.Sidebar .Subtitle {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-right: 10px;
+}
+
+.Sidebar .fa-database {
+    background-color: #3C3DE2;
+    color: white;
+    padding: 25px;
+    border-radius: 20px;
+    margin-left: 10px;
+}
+
+.Sidebar .Budgeter {
+    font-size: 30px;
+}
+
+.Sidebar .Money {
+    margin-right: 69px;
+}
+
+.Sidebar .Home {
+    width: 180px;
+    gap: 20px;
+    display: flex;
+    padding: 15px;
+    border-radius: 10px;
+    transition: all 1.0s ease-in-out;
+    margin: auto;
+    color: #6A7282;
+}
+
+.Sidebar .Home:hover {
+    background-color: #00000025;
+    padding: 15px;
+}
+
+.Sidebar .Home.active {
+    color: rgb(55, 0, 255);
+    background-color: #EFF6FF;
+    padding: 15px;
+    border-radius: 10px;
+    border: #0000005b solid 1px;
+}
+
+.Sidebar .Quick-Actions {
+    margin-right: 20px;
+}
+
+.Sidebar .fa-telegram {
+    color: #3C3DE2;
+    background-color: #D4F3E1;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.Sidebar .fa-plus {
+    color: #00A63E;
+    background-color: #D4F3E1;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.Sidebar .fa-receipt {
+    color: #00A63E;
+    background-color: #D4F3E1;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.Sidebar .fa-money-bill-trend-up {
+    color: #F54900;
+    background-color: #D4F3E1;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+
+@media screen and (max-width:640px) {
+    .Sidebar {
+        display: none;
+    }
+}
+
+@media screen and (min-width:640px) and (max-width:768px) {
+    .Sidebar {
+        display: none;
+    }
+}
+
+@media screen and (min-width:768px) and (max-width:1024px) {
+    .Sidebar {
+        display: none;
+    }
+}
+
+@media screen and (min-width:1024px) and (max-width:1280px) {
+    .Sidebar {
+        border-left: solid black 1px;
+        position: fixed;
+        width: 250px;
+        height: 100vh;
+    }
+
+    .Sidebar .Subtitle {
+        margin-top: 10px;
+        margin-bottom: 10px;
+        margin-right: 10px;
+    }
+
+    .Sidebar .fa-database {
+        background-color: #3C3DE2;
+        color: white;
+        padding: 25px;
+        border-radius: 20px;
+        margin-left: 10px;
+    }
+
+    .Sidebar .Budgeter {
+        font-size: 30px;
+    }
+
+    .Sidebar .Money {
+        margin-right: 69px;
+    }
+
+    .Sidebar .Home {
+        width: 180px;
+        gap: 20px;
+        display: flex;
+        padding: 15px;
+        border-radius: 10px;
+        transition: all 1.0s ease-in-out;
+        margin: auto;
+        color: #6A7282;
+    }
+
+    .Sidebar .Home:hover {
+        background-color: #00000025;
+        padding: 15px;
+    }
+
+    .Sidebar .Home.active {
+        color: rgb(55, 0, 255);
+        background-color: #EFF6FF;
+        padding: 15px;
+        border-radius: 10px;
+        border: #0000005b solid 1px;
+    }
+
+    .Sidebar .Quick-Actions {
+        margin-right: 20px;
+    }
+
+    .Sidebar .fa-telegram {
+        color: #3C3DE2;
+        background-color: #D4F3E1;
+        border-radius: 10px;
+        padding: 10px;
+    }
+
+    .Sidebar .fa-plus {
+        color: #00A63E;
+        background-color: #D4F3E1;
+        border-radius: 10px;
+        padding: 10px;
+    }
+
+    .Sidebar .fa-receipt {
+        color: #00A63E;
+        background-color: #D4F3E1;
+        border-radius: 10px;
+        padding: 10px;
+    }
+
+    .Sidebar .fa-money-bill-trend-up {
+        color: #F54900;
+        background-color: #D4F3E1;
+        border-radius: 10px;
+        padding: 10px;
+    }
+}
+
+@media screen and (min-width:1280px) and (max-width:1536px) {
+    .Sidebar {
+        border-left: solid black 1px;
+        position: fixed;
+        width: 250px;
+        height: 100vh;
+    }
+
+    .Sidebar .Subtitle {
+        margin-top: 10px;
+        margin-bottom: 10px;
+        margin-right: 10px;
+    }
+
+    .Sidebar .fa-database {
+        background-color: #3C3DE2;
+        color: white;
+        padding: 25px;
+        border-radius: 20px;
+        margin-left: 10px;
+    }
+
+    .Sidebar .Budgeter {
+        font-size: 30px;
+    }
+
+    .Sidebar .Money {
+        margin-right: 69px;
+    }
+
+    .Sidebar .Home {
+        width: 180px;
+        gap: 20px;
+        display: flex;
+        padding: 15px;
+        border-radius: 10px;
+        transition: all 1.0s ease-in-out;
+        margin: auto;
+        color: #6A7282;
+    }
+
+    .Sidebar .Home:hover {
+        background-color: #00000025;
+        padding: 15px;
+    }
+
+    .Sidebar .Home.active {
+        color: rgb(55, 0, 255);
+        background-color: #EFF6FF;
+        padding: 15px;
+        border-radius: 10px;
+        border: #0000005b solid 1px;
+    }
+
+    .Sidebar .Quick-Actions {
+        margin-right: 20px;
+    }
+
+    .Sidebar .fa-telegram {
+        color: #3C3DE2;
+        background-color: #D4F3E1;
+        border-radius: 10px;
+        padding: 10px;
+    }
+
+    .Sidebar .fa-plus {
+        color: #00A63E;
+        background-color: #D4F3E1;
+        border-radius: 10px;
+        padding: 10px;
+    }
+
+    .Sidebar .fa-receipt {
+        color: #00A63E;
+        background-color: #D4F3E1;
+        border-radius: 10px;
+        padding: 10px;
+    }
+
+    .Sidebar .fa-money-bill-trend-up {
+        color: #F54900;
+        background-color: #D4F3E1;
+        border-radius: 10px;
+        padding: 10px;
+    }
+}
+
+/* end-Sidebar */
+/*  */
+/* Start-Navbar */
+.Navbar {
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.Navbar .مدبّر {
+    background-color: #FDFEFF;
+    display: flex;
+    justify-content: space-between;
+    border: solid #E2E2E3 2px;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.Navbar .fa-database {
+    background-color: #2953F3;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-left: 8px;
+}
+
+.Navbar .Budgete {
+    font-size: 35px;
+}
+
+.Navbar .Mone {
+    margin-right: 69px;
+}
+
+.Navbar .Subtit {
+    display: flex;
+}
+
+.Navbar .متصل {
+    background-color: #F0FDF4;
+    margin-top: 15px;
+    margin-right: 10px;
+    padding: 5px;
+    border: solid #67ff9f54 1px;
+    border-radius: 10px;
+    width: 30px;
+    height: 20px;
+
+}
+
+.Navbar .image {
+    width: 100px;
+    display: flex;
+    border: solid #E2E2E3 2px;
+    padding: 10px;
+    border-radius: 10px;
+    flex-direction: row-reverse;
+    height: 40px;
+}
+
+.Navbar .image img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.Navbar .سيف {
+    display: inline;
+    flex-wrap: nowrap;
+    width: max-content;
+    white-space: nowrap;
+}
+
+.Navbar .أسام {
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+.Navbar .fa-magnifying-glass {
+    padding: 10px;
+    border: solid #E5E7EB 1px;
+    border-radius: 10px;
+    color: rgba(0, 0, 0, 0.26);
+    transition: all 1.0s;
+}
+
+.Navbar .fa-magnifying-glass:hover {
+    background-color: rgba(0, 0, 0, 0.26);
+}
+
+.Navbar .fa-bell:hover {
+    background-color: rgba(0, 0, 0, 0.26);
+}
+
+.Navbar .fa-bell {
+    position: relative;
+    padding: 10px;
+    border: solid #E5E7EB 1px;
+    border-radius: 10px;
+    color: rgba(0, 0, 0, 0.26);
+    transition: all 1.0s;
+}
+
+.Navbar .red {
+    position: absolute;
+    background-color: rgb(255, 0, 0);
+    color: white;
+    padding: 5px;
+    border-radius: 50%;
+    height: 8px;
+    font-size: 10px;
+    margin-left: 10px;
+}
+
+.Navbar .icons {
+    display: flex;
+    gap: 10px;
+}
+
+.Navbar .icon {
+    margin-right: 200px;
+    margin-top: 20px;
+}
+
+@media screen and (max-width:640px) {
+
+    .Navbar {
+        align-items: center;
+        border-radius: 10px;
+        margin: auto;
+        padding: 10px;
+        max-width: 450px;
+        width: 100%;
+        margin: 0 auto;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .Navbar .مدبّر {
+        background-color: #FDFEFF;
+        border: solid #E2E2E3 2px;
+        border-radius: 20px;
+        width: 330px;
+    }
+
+    .Navbar .image {
+        display: none;
+    }
+
+    .Navbar .متصل {
+        background-color: #F0FDF4;
+        margin-top: 15px;
+        margin-right: 10px;
+        padding: 5px;
+        border: solid #67ff9f54 1px;
+        border-radius: 10px;
+        width: 30px;
+        height: 20px;
+        display: none;
+    }
+
+    .Navbar .fa-magnifying-glass {
+        padding: 10px;
+        border: solid #E5E7EB 1px;
+        border-radius: 10px;
+        color: rgba(0, 0, 0, 0.26);
+        transition: all 1.0s;
+    }
+
+    .Navbar .fa-magnifying-glass:hover {
+        background-color: rgba(0, 0, 0, 0.26);
+    }
+
+    .Navbar .icon {
+        margin-right: 10px;
+        margin-top: 10px;
+    }
+}
+
+@media screen and (min-width:768px) and (max-width:1024px) {
+    .Navbar {
+        width: 100%;
+        margin: 0 auto;
+        align-items: center;
+        border-radius: 10px;
+        margin: auto;
+        padding: 10px;
+        max-width: 1024px
+    }
+
+    .Navbar .مدبّر {
+        background-color: #FDFEFF;
+        display: flex;
+        justify-content: space-between;
+        border: solid #E2E2E3 2px;
+        border-radius: 20px;
+        padding: 20px;
+    }
+
+    .Navbar .fa-database {
+        background-color: #2953F3;
+        color: white;
+        padding: 20px;
+        border-radius: 10px;
+        margin-left: 8px;
+    }
+
+    .Navbar .Budgete {
+        font-size: 35px;
+    }
+
+    .Navbar .Mone {
+        margin-right: 69px;
+    }
+
+    .Navbar .Subtit {
+        display: flex;
+    }
+
+    .Navbar .متصل {
+        background-color: #F0FDF4;
+        margin-top: 15px;
+        margin-right: 10px;
+        padding: 5px;
+        border: solid #67ff9f54 1px;
+        border-radius: 10px;
+        width: 30px;
+        height: 20px;
+
+    }
+
+    .Navbar .image {
+        width: 100px;
+        display: flex;
+        border: solid #E2E2E3 2px;
+        padding: 10px;
+        border-radius: 10px;
+        flex-direction: row-reverse;
+
+    }
+
+    .Navbar .image img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .Navbar .سيف {
+        display: inline;
+        flex-wrap: nowrap;
+        width: max-content;
+        white-space: nowrap;
+    }
+
+    .Navbar .أسام {
+        display: flex;
+        flex-wrap: nowrap;
+    }
+
+    .Navbar .fa-magnifying-glass {
+        padding: 10px;
+        border: solid #E5E7EB 1px;
+        border-radius: 10px;
+        color: rgba(0, 0, 0, 0.26);
+        transition: all 1.0s;
+    }
+
+    .Navbar .fa-magnifying-glass:hover {
+        background-color: rgba(0, 0, 0, 0.26);
+    }
+
+    .Navbar .fa-bell:hover {
+        background-color: rgba(0, 0, 0, 0.26);
+    }
+
+    .Navbar .fa-bell {
+        position: relative;
+        padding: 10px;
+        border: solid #E5E7EB 1px;
+        border-radius: 10px;
+        color: rgba(0, 0, 0, 0.26);
+        transition: all 1.0s;
+    }
+
+    .Navbar .red {
+        position: absolute;
+        background-color: rgb(255, 0, 0);
+        color: white;
+        padding: 5px;
+        border-radius: 50%;
+        height: 8px;
+        font-size: 10px;
+        margin-left: 10px;
+    }
+
+    .Navbar .icons {
+        display: flex;
+        gap: 10px;
+    }
+
+    .Navbar .icon {
+        margin-right: 200px;
+        margin-top: 20px;
+    }
+}
+
+@media screen and (min-width:1024px) and (max-width:1280px) {
+
+
+    .Navbar {
+        width: 100%;
+        margin: 0 auto;
+        align-items: center;
+        border-radius: 10px;
+        margin: auto;
+        padding: 10px;
+        max-width: 1280px
+    }
+
+    .Navbar .مدبّر {
+        background-color: #FDFEFF;
+        display: flex;
+        justify-content: space-between;
+        border: solid #E2E2E3 2px;
+        border-radius: 20px;
+        padding: 20px;
+    }
+
+    .Navbar .fa-database {
+        background-color: #2953F3;
+        color: white;
+        padding: 20px;
+        border-radius: 10px;
+        margin-left: 8px;
+    }
+
+    .Navbar .Budgete {
+        font-size: 35px;
+    }
+
+    .Navbar .Mone {
+        margin-right: 69px;
+    }
+
+    .Navbar .Subtit {
+        display: flex;
+    }
+
+    .Navbar .متصل {
+        background-color: #F0FDF4;
+        margin-top: 15px;
+        margin-right: 10px;
+        padding: 5px;
+        border: solid #67ff9f54 1px;
+        border-radius: 10px;
+        width: 30px;
+        height: 20px;
+
+    }
+
+    .Navbar .image {
+        width: 100px;
+        display: flex;
+        border: solid #E2E2E3 2px;
+        padding: 10px;
+        border-radius: 10px;
+        flex-direction: row-reverse;
+
+    }
+
+    .Navbar .image img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .Navbar .سيف {
+        display: inline;
+        flex-wrap: nowrap;
+        width: max-content;
+        white-space: nowrap;
+    }
+
+    .Navbar .أسام {
+        display: flex;
+        flex-wrap: nowrap;
+    }
+
+    .Navbar .fa-magnifying-glass {
+        padding: 10px;
+        border: solid #E5E7EB 1px;
+        border-radius: 10px;
+        color: rgba(0, 0, 0, 0.26);
+        transition: all 1.0s;
+    }
+
+    .Navbar .fa-magnifying-glass:hover {
+        background-color: rgba(0, 0, 0, 0.26);
+    }
+
+    .Navbar .fa-bell:hover {
+        background-color: rgba(0, 0, 0, 0.26);
+    }
+
+    .Navbar .fa-bell {
+        position: relative;
+        padding: 10px;
+        border: solid #E5E7EB 1px;
+        border-radius: 10px;
+        color: rgba(0, 0, 0, 0.26);
+        transition: all 1.0s;
+    }
+
+    .Navbar .red {
+        position: absolute;
+        background-color: rgb(255, 0, 0);
+        color: white;
+        padding: 5px;
+        border-radius: 50%;
+        height: 8px;
+        font-size: 10px;
+        margin-left: 10px;
+    }
+
+    .Navbar .icons {
+        display: flex;
+        gap: 10px;
+    }
+
+    .Navbar .icon {
+        margin-right: 200px;
+        margin-top: 20px;
+    }
+
+
+}
+
+@media screen and (min-width:1280px) and (max-width:1536px) {
+
+    .Navbar {
+        width: 100%;
+        margin: 0 auto;
+        align-items: center;
+        border-radius: 10px;
+        margin: auto;
+        padding: 10px;
+        max-width: 1280px
+    }
+
+    .Navbar .مدبّر {
+        background-color: #FDFEFF;
+        display: flex;
+        justify-content: space-between;
+        border: solid #E2E2E3 2px;
+        border-radius: 20px;
+        padding: 20px;
+    }
+
+    .Navbar .fa-database {
+        background-color: #2953F3;
+        color: white;
+        padding: 20px;
+        border-radius: 10px;
+        margin-left: 8px;
+    }
+
+    .Navbar .Budgete {
+        font-size: 35px;
+    }
+
+    .Navbar .Mone {
+        margin-right: 69px;
+    }
+
+    .Navbar .Subtit {
+        display: flex;
+    }
+
+    .Navbar .متصل {
+        background-color: #F0FDF4;
+        margin-top: 15px;
+        margin-right: 10px;
+        padding: 5px;
+        border: solid #67ff9f54 1px;
+        border-radius: 10px;
+        width: 30px;
+        height: 20px;
+
+    }
+
+    .Navbar .image {
+        width: 100px;
+        display: flex;
+        border: solid #E2E2E3 2px;
+        padding: 10px;
+        border-radius: 10px;
+        flex-direction: row-reverse;
+
+    }
+
+    .Navbar .image img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .Navbar .سيف {
+        display: inline;
+        flex-wrap: nowrap;
+        width: max-content;
+        white-space: nowrap;
+    }
+
+    .Navbar .أسام {
+        display: flex;
+        flex-wrap: nowrap;
+    }
+
+    .Navbar .fa-magnifying-glass {
+        padding: 10px;
+        border: solid #E5E7EB 1px;
+        border-radius: 10px;
+        color: rgba(0, 0, 0, 0.26);
+        transition: all 1.0s;
+    }
+
+    .Navbar .fa-magnifying-glass:hover {
+        background-color: rgba(0, 0, 0, 0.26);
+    }
+
+    .Navbar .fa-bell:hover {
+        background-color: rgba(0, 0, 0, 0.26);
+    }
+
+    .Navbar .fa-bell {
+        position: relative;
+        padding: 10px;
+        border: solid #E5E7EB 1px;
+        border-radius: 10px;
+        color: rgba(0, 0, 0, 0.26);
+        transition: all 1.0s;
+    }
+
+    .Navbar .red {
+        position: absolute;
+        background-color: rgb(255, 0, 0);
+        color: white;
+        padding: 5px;
+        border-radius: 50%;
+        height: 8px;
+        font-size: 10px;
+        margin-left: 10px;
+    }
+
+    .Navbar .icons {
+        display: flex;
+        gap: 10px;
+    }
+
+    .Navbar .icon {
+        margin-right: 200px;
+        margin-top: 20px;
+    }
+
+
+
+
+}
+
+/* end-Navbar */
+/*  */
+/* Start-Cards */
+.Cards .الميزانية {
+    display: flex;
+    gap: 20px;
+    margin-right: 40px;
+}
+
+.Cards .Card {
+    border: solid #E5E7EB 2px;
+    border-radius: 10px;
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    background-color: rgb(255, 255, 255);
+    width: 300px;
+
+}
+
+.Cards .Stock {
+    color: red;
+}
+
+.Cards .Arrow {
+    color: rgb(0, 128, 17);
+}
+
+@media screen and (max-width:640px) {
+
+    .Cards .الميزانية {
+        display: block;
+        margin-right: 10px;
+    }
+
+    .Cards .Card {
+        border: solid #E5E7EB 2px;
+        border-radius: 10px;
+        padding-top: 20px;
+        padding-right: 20px;
+        padding-bottom: 20px;
+        background-color: rgb(255, 255, 255);
+        width: 340px;
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+
+    .Cards .Stock {
+        color: red;
+    }
+
+    .Cards .Arrow {
+        color: rgb(0, 128, 17);
+    }
+}
+
+@media screen and (min-width:768px) and (max-width:1024px) {
+
+
+    .Cards .الميزانية {
+        display: flex;
+        gap: 40px;
+    }
+
+    .Cards .Card {
+        border: solid #E5E7EB 2px;
+        border-radius: 10px;
+        padding-top: 20px;
+        padding-right: 20px;
+        padding-bottom: 20px;
+        background-color: rgb(255, 255, 255);
+        width: 300px;
+    }
+
+    .Cards .Stock {
+        color: red;
+    }
+
+    .Cards .Arrow {
+        color: rgb(0, 128, 17);
+    }
+
+
+
+}
+
+@media screen and (min-width:1024px) and (max-width:1280px) {
+
+    .Cards .الميزانية {
+        display: flex;
+        gap: 40px;
+    }
+
+    .Cards .Card {
+        border: solid #E5E7EB 2px;
+        border-radius: 10px;
+        padding-top: 20px;
+        padding-right: 20px;
+        padding-bottom: 20px;
+        background-color: rgb(255, 255, 255);
+        width: 300px;
+    }
+
+    .Cards .Stock {
+        color: red;
+    }
+
+    .Cards .Arrow {
+        color: rgb(0, 128, 17);
+    }
+
+
+}
+
+@media screen and (min-width:1280px) and (max-width:1536px) {
+
+    .Cards .الميزانية {}
+
+    .Cards .Card {
+        border: solid #E5E7EB 2px;
+        border-radius: 10px;
+        padding-top: 20px;
+        padding-right: 20px;
+        padding-bottom: 20px;
+        background-color: rgb(255, 255, 255);
+        width: 300px;
+    }
+
+    .Cards .Stock {
+        color: red;
+    }
+
+    .Cards .Arrow {
+        color: rgb(0, 128, 17);
+    }
+
+
+}
+
+/* end-Cards */
+/*  */
+/* Start-Section-1 */
+.Section-1 {
+    margin-bottom: 100px;
+    
+}
+
+.Section-1 .grid {
+    display: grid;
+    grid-template-columns: 63% 33%;
+    grid-template-rows: repeat(2, 360px);
+    gap: 10px;
+    margin-top: 30px;
+    margin-right: 39px;
+}
+
+.Section-1 .grid .item-1 {
+    grid-row: 1 /3;
+    border-radius: 10px;
+    border: solid 1px rgba(0, 0, 0, 0.308);
+}
+
+.Section-1 .th {
+    padding-left: 140px;
+}
+
+.Section-1 .the {
+    padding-left: 50px;
+}
+
+.Section-1 .جنية-1 {
+    color: #008d36;
+    font-size: 20px;
+}
+
+.Section-1 .Revenue {
+    width: 40px;
+}
+
+.Section-1 .Revenue img {
+    width: 100%;
+    border-radius: 50%;
+}
+
+.Section-1 .Pair {
+    display: flex;
+    gap: 10px;
+}
+
+.Section-1 .tr td {
+    padding: 10px;
+}
+
+.Section-1 .grid .item-2 {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 15px;
+    border: solid 1px rgba(0, 0, 0, 0.479);
+}
+
+.Section-1 .grid .item-3 {
+    border-radius: 10px;
+    border: solid 1px rgba(36, 26, 26, 0.308);
+    padding: 10px;
+}
+
+.Section-1 .table {
+    display: grid;
+    grid-template-columns: 7fr 1fr;
+    align-items: center;
+}
+
+.Section-1 table {
+    display: grid;
+    grid-template-columns: 100px 100px 120px;
+    grid-template-rows: 100px 100px 100px;
+    gap: 100px;
+    height: 700px;
+    padding-right: 10px;
+
+}
+
+.Section-1 .table .Revenue .fa-utensils {
+    background-color: #FFEDD4;
+    color: #F54900;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.Section-1 .table .Revenue .fa-cart-shopping {
+    background-color: #3533a818;
+    color: #002df5;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.Section-1 .table .Revenue .fa-cart-shopping {
+    background-color: #3533a818;
+    color: #002df5;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.Section-1 .table .fa-gas-pump {
+    color: #f50000;
+    background-color: rgba(255, 0, 0, 0.24);
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.Section-1 .table .fa-film {
+    color: #1100ff;
+    background-color: #E0E7FF;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+
+.Section-1 .table .fa-dumbbell {
+    color: #0092B8;
+    background-color: #CEFAFE;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.Section-1 .table .fa-graduation-cap {
+    color: #009966;
+    background-color: #D0FAE5;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.Section-1 .Income {
+    background-color: #DBFCE7;
+    border-radius: 30px;
+    color: #003815;
+    padding: 5px;
+
+}
+
+.Section-1 .HG {
+    background-color: #E0E7FF;
+    border-radius: 30px;
+    color: #372AAC;
+    padding: 5px;
+
+}
+
+.Section-1 .HB {
+    background-color: #CEFAFE;
+    border-radius: 30px;
+    color: #2f833d;
+    padding: 5px;
+
+}
+
+.Section-1 .cv {
+    background-color: #ea00ff48;
+    border-radius: 30px;
+    color: #6c456d;
+    padding: 3px;
+}
+
+.Section-1 .rrr {
+    background-color: #ecd5b5;
+    border-radius: 30px;
+    color: #af3805;
+    padding: 6px;
+}
+
+.Section-1 .yyy {
+    background-color: #0400ff48;
+    border-radius: 30px;
+    color: #0004ff;
+    padding: 2px;
+}
+
+.Section-1 .vc {
+    background-color: #ff000048;
+    border-radius: 30px;
+    color: #ff0000;
+    padding: 4px;
+}
+
+.Section-1 .nm {
+    background-color: #FEF9C2;
+    border-radius: 20px;
+    color: #894B00;
+    padding: 10px;
+}
+
+.Section-1 .الأنشطة {
+    background-color: #EFF6FF;
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+    border-left: solid 5px rgb(68, 0, 255);
+}
+
+.Section-1 .الحديثة {
+    color: black;
+}
+
+.Section-1 .جديد {
+    background-color: #EFF6FF;
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+    border-left: solid 5px #00C950;
+    margin-bottom: 10px;
+}
+
+.Section-1 .fa-user-plus {
+    background-color: #DBEAFE;
+    color: #0026ff;
+    padding: 10px;
+    border-radius: 10px;
+    margin-left: 5px;
+}
+
+
+.Section-1 .fa-credit-card {
+    background-color: #DBEAFE;
+    color: #41bb41;
+    padding: 10px;
+    border-radius: 10px;
+    margin-left: 5px;
+}
+
+.Section-1 .حساب {
+    color: blue;
+    margin-right: 60px;
+}
+
+.Section-1 .ec {
+    color: rgb(40, 170, 0);
+    margin-right: 95px;
+}
+
+.Section-1 .عرض {
+    text-align: center;
+    color: blue;
+}
+
+.Section-1 .الفواتير-الكل {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    align-items: center;
+}
+
+.Section-1 .إجمالي {
+    text-align: center;
+}
+
+.Section-1 .جني {
+    font-size: 30px;
+}
+
+.Section-1 .كهرباء {
+    text-align: center;
+    padding: 20px;
+    height: 60px;
+}
+
+.Section-1 .إنترنت {
+    text-align: center;
+    padding: 20px;
+    height: 60px;
+}
+
+.Section-1 .هاتف {
+    text-align: center;
+    padding: 20px;
+    height: 60px;
+}
+
+.Section-1 .Netflix {
+    text-align: center;
+    padding: 20px;
+    height: 60px;
+}
+
+.Section-1 .كهرباء {
+    text-align: center;
+    padding: 20px;
+    height: 60px;
+}
+
+.Section-1 .كهرباء {
+    text-align: center;
+    padding: 20px;
+    height: 60px;
+}
+
+.Section-1 .كهرباء-إنترنت {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    max-width: 360px;
+}
+
+.Section-1 .fa-bolt-lightning {
+    background-color: #FEF9C2;
+    color: #D08700;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+
+.Section-1 .fa-wifi {
+    background-color: #52d1b859;
+    color: #3700ff;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+
+.Section-1 .fa-phone {
+    background-color: #12e40b4f;
+    color: #199b2a;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.Section-1 .fa-bolt-lightning {
+    background-color: #FEF9C2;
+    color: #D08700;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.Section-1 .fa-tv {
+    background-color: #ff00004f;
+    color: #ff0000;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.Section-1 .أيام {
+    color: #D08700;
+}
+
+.Section-1 .AS {
+    color: #ff0000;
+}
+
+.Section-1 .ok {
+    color: #6e6464;
+}
+
+.Section-1 .SA {
+    color: #05d131;
+}
+
+@media screen and (max-width:640px) {
+    .Section-1 .grid {
+        display: flex;
+        flex-direction: column;
+        max-width: 100%;
+    }
+
+    .Section-1 .grid .item-1 {
+        grid-row: 1 /3;
+        border-radius: 10px;
+        border: solid 1px rgba(0, 0, 0, 0.308);
+    }
+
+    .Section-1 .th {
+        padding-left: 140px;
+    }
+
+    .Section-1 .the {
+        padding-left: 50px;
+    }
+
+    .Section-1 .جنية {
+        color: #008d36;
+        font-size: 20px;
+    }
+
+    .Section-1 .Revenue {
+        width: 40px;
+    }
+
+    .Section-1 .Revenue img {
+        width: 100%;
+        border-radius: 50%;
+    }
+
+    .Section-1 .Pair {
+        display: flex;
+        gap: 10px;
+    }
+
+    .Section-1 .grid .item-2 {
+        background-color: #ffffff;
+        color: white;
+        border-radius: 10px;
+        padding: 15px;
+        border: solid 1px rgba(0, 0, 0, 0.479);
+    }
+
+    .Section-1 .grid .item-3 {
+        color: rgb(0, 0, 0);
+        border-radius: 10px;
+        border: solid 1px rgba(0, 0, 0, 0.308);
+        padding: 10px;
+        height: 400px;
+
+    }
+
+    .Section-1 .table {
+        display: grid;
+        grid-template-columns: 7fr 1fr;
+        align-items: center;
+
+    }
+
+    .Section-1 table {
+        display: grid;
+        grid-template-columns: 100px 100px 120px;
+        grid-template-rows: 100px 100px 100px;
+        gap: 100px;
+        height: 640px;
+        padding-right: 10px;
+    }
+
+    .Section-1 .Income {
+
+        background-color: #DBFCE7;
+        padding: 5px;
+        border-radius: 30px;
+        color: #003815;
+    }
+
+    .Section-1 .الأنشطة {
+        background-color: #EFF6FF;
+        color: black;
+        padding: 10px;
+        border-radius: 10px;
+        border-left: solid 5px rgb(68, 0, 255);
+    }
+
+    .Section-1 .الحديثة {
+        color: black;
+    }
+
+  .Section-1 .جديد {
+    background-color: #EFF6FF;
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+    border-left: solid 5px #00C950;
+    margin-bottom: 10px;
+}
+
+    .Section-1 .fa-user-plus {
+        background-color: #DBEAFE;
+        color: #3C3DE2;
+        padding: 10px;
+        border-radius: 10px;
+        margin-left: 5px;
+    }
+
+    .Section-1 .حساب {
+        color: blue;
+        margin-right: 60px;
+    }
+
+    .Section-1 .عرض {
+        text-align: center;
+        color: blue;
+    }
+
+    .Section-1 .الفواتير {
+        display: grid;
+        grid-template-columns: 3fr 1fr;
+        align-items: center;
+    }
+
+    .Section-1 .الفواتير-الكل {
+        display: grid;
+        grid-template-columns: 3fr 1fr;
+        align-items: center;
+    }
+
+    .Section-1 .إجمالي {
+        margin: auto;
+        text-align: center;
+    }
+
+    .Section-1 .جني {
+        font-size: 30px;
+    }
+
+    .Section-1 .كهرباء {
+        text-align: center;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    .Section-1 .كهرباء-إنترنت {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        max-width: 360px;
+        margin: 2rem auto;
+    }
+
+    .Section-1 .fa-bolt-lightning {
+        background-color: #FEF9C2;
+        color: #D08700;
+        padding: 10px;
+        border-radius: 10px;
+    }
+
+    .Section-1 .fa-wifi {
+        background-color: #52d1b859;
+        color: #3700ff;
+        padding: 10px;
+        border-radius: 10px;
+    }
+
+    .Section-1 .أيام {
+        color: #D08700;
+    }
+
+}
+
+@media screen and (min-width:768px) and (max-width:1024px) {
+    .Section-1 .grid {
+        display: flex;
+        flex-direction: column;
+        max-width: 100%;
+    }
+
+    .Section-1 .grid .item-1 {
+        grid-row: 1 /3;
+        border-radius: 10px;
+        padding: 20px;
+        border: solid 1px rgba(0, 0, 0, 0.308);
+        height: 700px;
+    }
+
+    .Section-1 .th {
+        padding-left: 140px;
+    }
+
+    .Section-1 .the {
+        padding-left: 50px;
+    }
+
+    .Section-1 .جنية {
+        color: #008d36;
+        font-size: 20px;
+    }
+
+    .Section-1 .Revenue {
+        width: 40px;
+    }
+
+    .Section-1 .Revenue img {
+        width: 100%;
+        border-radius: 50%;
+    }
+
+    .Section-1 .Pair {
+        display: flex;
+        gap: 10px;
+    }
+
+    .Section-1 .tr td {
+        padding: 10px;
+    }
+
+    .Section-1 .grid .item-2 {
+        background-color: #ffffff;
+        color: white;
+        border-radius: 10px;
+        padding: 15px;
+        border: solid 1px rgba(0, 0, 0, 0.479);
+    }
+
+    .Section-1 .grid .item-3 {
+        color: rgb(0, 0, 0);
+        border-radius: 10px;
+        border: solid 1px rgba(0, 0, 0, 0.308);
+        padding: 10px;
+        height: 450px;
+        background-color: f;
+    }
+
+    .Section-1 .table {
+        display: grid;
+        grid-template-columns: 7fr 1fr;
+        align-items: center;
+
+    }
+
+    .Section-1 table {
+        display: grid;
+        grid-template-columns: 100px 100px 120px;
+        grid-template-rows: 100px 100px 100px;
+        gap: 100px;
+        height: 740px;
+        padding-right: 10px;
+    }
+
+    .Section-1 .Income {
+
+        background-color: #DBFCE7;
+        padding: 5px;
+        border-radius: 30px;
+        color: #003815;
+    }
+
+    .Section-1 .الأنشطة {
+        background-color: #EFF6FF;
+        color: black;
+        padding: 10px;
+        border-radius: 10px;
+        border-left: solid 5px rgb(68, 0, 255);
+    }
+
+    .Section-1 .الحديثة {
+        color: black;
+    }
+
+    .Section-1 .جديد {
+    background-color: #EFF6FF;
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+    border-left: solid 5px #00C950;
+    margin-bottom: 10px;
+}
+
+    .Section-1 .fa-user-plus {
+        background-color: #DBEAFE;
+        color: #3C3DE2;
+        padding: 10px;
+        border-radius: 10px;
+        margin-left: 5px;
+    }
+
+    .Section-1 .حساب {
+        color: blue;
+        margin-right: 60px;
+    }
+
+    .Section-1 .عرض {
+        text-align: center;
+        color: blue;
+    }
+
+    .Section-1 .الفواتير {
+        display: grid;
+        grid-template-columns: 3fr 1fr;
+        align-items: center;
+    }
+
+    .Section-1 .الفواتير-الكل {
+        display: grid;
+        grid-template-columns: 3fr 1fr;
+        align-items: center;
+    }
+
+    .Section-1 .إجمالي {
+        margin: auto;
+        text-align: center;
+    }
+
+    .Section-1 .جني {
+        font-size: 30px;
+    }
+
+    .Section-1 .كهرباء {
+        margin: auto;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .Section-1 .كهرباء-إنترنت {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        max-width: 360px;
+        margin: 2rem auto;
+    }
+
+    .Section-1 .fa-bolt-lightning {
+        background-color: #FEF9C2;
+        color: #D08700;
+        padding: 10px;
+        border-radius: 10px;
+    }
+
+    .Section-1 .fa-wifi {
+        background-color: #52d1b859;
+        color: #3700ff;
+        padding: 10px;
+        border-radius: 10px;
+    }
+
+    .Section-1 .أيام {
+        color: #D08700;
+    }
+}
+
+@media screen and (min-width:1024px) and (max-width:1280px) {
+    .Section-1 .grid {
+        display: flex;
+        flex-direction: column;
+        max-width: 100%;
+    }
+
+    .Section-1 .grid .item-1 {
+        grid-row: 1 /3;
+        border-radius: 10px;
+        padding: 20px;
+        border: solid 1px rgba(0, 0, 0, 0.308);
+        height: 700px;
+    }
+
+    .Section-1 .th {
+        padding-left: 170px;
+    }
+
+    .Section-1 .the {
+        padding-left: 50px;
+    }
+
+    .Section-1 .جنية {
+        color: #008d36;
+        font-size: 20px;
+    }
+
+    .Section-1 .Revenue {
+        width: 40px;
+    }
+
+    .Section-1 .Revenue img {
+        width: 100%;
+        border-radius: 50%;
+    }
+
+    .Section-1 .Pair {
+        display: flex;
+        gap: 10px;
+    }
+
+    .Section-1 .tr td {
+        padding: 10px;
+    }
+
+    .Section-1 .grid .item-2 {
+        background-color: #ffffff;
+        color: white;
+        border-radius: 10px;
+        padding: 15px;
+        border: solid 1px rgba(0, 0, 0, 0.479);
+    }
+
+    .Section-1 .grid .item-3 {
+        color: rgb(0, 0, 0);
+        border-radius: 10px;
+        border: solid 1px rgba(0, 0, 0, 0.308);
+        padding: 10px;
+        height: 450px;
+    }
+
+    .Section-1 .table {
+        display: grid;
+        grid-template-columns: 7fr 1fr;
+        align-items: center;
+
+    }
+
+    .Section-1 table {
+        display: grid;
+        grid-template-columns: 100px 100px 120px;
+        grid-template-rows: 100px 100px 100px;
+        gap: 100px;
+        height: 740px;
+        padding-right: 10px;
+    }
+
+    .Section-1 .Income {
+
+        background-color: #DBFCE7;
+        padding: 5px;
+        border-radius: 30px;
+        color: #003815;
+    }
+
+    .Section-1 .الأنشطة {
+        background-color: #EFF6FF;
+        color: black;
+        padding: 10px;
+        border-radius: 10px;
+        border-left: solid 5px rgb(68, 0, 255);
+    }
+
+    .Section-1 .الحديثة {
+        color: black;
+    }
+
+   .Section-1 .جديد {
+    background-color: #EFF6FF;
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+    border-left: solid 5px #00C950;
+    margin-bottom: 10px;
+}
+
+    .Section-1 .fa-user-plus {
+        background-color: #DBEAFE;
+        color: #3C3DE2;
+        padding: 10px;
+        border-radius: 10px;
+        margin-left: 5px;
+    }
+
+    .Section-1 .حساب {
+        color: blue;
+        margin-right: 60px;
+    }
+
+    .Section-1 .عرض {
+        text-align: center;
+        color: blue;
+    }
+
+    .Section-1 .الفواتير {
+        display: grid;
+        grid-template-columns: 3fr 1fr;
+        align-items: center;
+    }
+
+    .Section-1 .الفواتير-الكل {
+        display: grid;
+        grid-template-columns: 3fr 1fr;
+        align-items: center;
+    }
+
+    .Section-1 .إجمالي {
+        margin: auto;
+        text-align: center;
+    }
+
+    .Section-1 .جني {
+        font-size: 30px;
+    }
+
+    .Section-1 .كهرباء {
+        margin: auto;
+        text-align: center;
+        padding: 20px;
+        border-radius: 10px;
+        margin-top: 20px;
+    }
+
+    .Section-1 .كهرباء-إنترنت {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        max-width: 360px;
+        margin: 2rem auto;
+    }
+
+    .Section-1 .fa-bolt-lightning {
+        background-color: #FEF9C2;
+        color: #D08700;
+        padding: 10px;
+        border-radius: 10px;
+    }
+
+    .Section-1 .fa-wifi {
+        background-color: #52d1b859;
+        color: #3700ff;
+        padding: 10px;
+        border-radius: 10px;
+    }
+
+    .Section-1 .أيام {
+        color: #D08700;
+    }
+
+}
+
+/* end-Section-1 */
+/*  */
+/* Start-Section-2 */
+
+.Section-2 .lorems {
+    height: 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.Section-2 .lore {
+    height: 200px;
+    border-radius: 15px;
+    padding: 10px;
+    border: solid 1px rgba(0, 0, 0, 0.171);
+    background-color: white;
+}
+
+.Section-2 .lo {
+    height: 350px;
+    border-radius: 15px;
+    grid-column: 2;
+    grid-row: 2;
+    border: solid 1px rgba(0, 0, 0, 0.164);
+    padding: 10px;
+    width: 300px;
+    margin-bottom: 400px;
+}
+
+.Section-2 .lor {
+    height: 900px;
+    grid-row: 1 / span 2;
+    width: 320px;
+    border-radius: 20px;
+    border: solid rgba(0, 0, 0, 0.24) 1px;
+    padding: 20px;
+}
+
+.Section-2 .lorem {
+    background-color: rgb(255, 255, 255);
+    grid-column: 1;
+    grid-row: 1 /span 2;
+    border: solid 1px rgba(0, 0, 0, 0.205);
+    border-radius: 10px;
+    width: 330px;
+    height: 990px;
+    padding: 10px;
+}
+
+.Section-2 .التفاصيل {
+    margin-right: 120px;
+}
+
+.Section-2 .إجمالي {
+
+    background-color: #EEF4FF;
+    height: 200px;
+    width: 300px;
+    border-radius: 10px;
+    margin-top: 20px;
+    border: solid rgba(163, 109, 109, 0.349) 1px;
+    margin: auto;
+}
+
+.Section-2 .A {
+    margin-top: 0px;
+    padding-top: 10px;
+    width: 100px;
+}
+
+.Section-2 h2 {
+    width: 120px;
+    padding-right: 0px;
+}
+
+.Section-2 .المتبقي {
+    margin-right: 180px;
+    color: rgba(0, 0, 0, 0.281);
+}
+
+.Section-2 .color {
+    background-color: rgb(104, 104, 134);
+    height: 9px;
+    border-radius: 20px;
+    width: 250px;
+    margin: auto;
+}
+
+.Section-2 .blue {
+
+    background-color: #2953F3;
+    height: 9px;
+    border-radius: 10px;
+    margin-left: 30px;
+
+}
+
+.Section-2 .u {
+    margin-right: 200px;
+    color: #00A63E;
+}
+
+.Section-2 .المستخدم {
+    margin-left: 100px;
+}
+
+.Section-2 .التحليل {
+    margin-right: 120px;
+}
+
+.Section-2 .BN {
+    display: flex;
+    margin-top: 20px;
+}
+
+.Section-2 .NB {
+    margin-right: 100px;
+    padding-bottom: 10px;
+}
+
+.Section-2 .المصروفات {
+    margin-right: 70px;
+}
+
+.Section-2 .الأسبوع {
+    padding-bottom: 100px;
+    margin: 120px;
+    margin-bottom: 100px;
+}
+
+.Section-2 .re {
+    background-color: #017e31;
+    height: 100px;
+    width: 15px;
+
+}
+
+.Section-2 .yu {
+    background-color: #ff0000;
+    height: 50px;
+    width: 15px;
+    margin-top: 50px;
+}
+
+.Section-2 .dh {
+    display: flex;
+    gap: 5px;
+    margin-right: 130px;
+}
+
+.Section-2 .ii {
+    margin-right: 150px;
+    margin-top: 10px;
+}
+
+.Section-2 .ff {
+    background-color: #e2e6eb;
+    border-radius: 10px;
+    border: solid 1px rgba(224, 204, 204, 0.171);
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.Section-2 .fff {
+    background-color: #e2e6eb;
+    border-radius: 10px;
+    border: solid 1px rgba(219, 205, 205, 0.171);
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.Section-2 .ffff {
+    background-color: #e2e6eb;
+    border-radius: 10px;
+    border: solid 1px rgba(168, 156, 156, 0.171);
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.Section-2 .fa-folder {
+    color: #2f00ff;
+    padding: 10px;
+    background-color: #a79ae077;
+    border-radius: 10px;
+}
+
+.Section-2 .fa-piggy-bank {
+    color: #00A63E;
+    padding: 10px;
+    background-color: #a79ae077;
+    border-radius: 10px;
+}
+
+.Section-2 .pl {
+    width: 200px;
+    margin-right: 40px;
+}
+
+.Section-2 .trtr {
+    margin-right: 300px;
+}
+
+.Section-2 .HH {
+    padding-right: 200px;
+
+}
+
+.Section-2 .Visa {
+    width: 250px;
+    height: 200px;
+    perspective: 1000px;
+    margin: 20px;
+    margin-top: 10px;
+    position: 10px;
+    transform-style: preserve-3d;
+    transition: 0.4s ease;
+    background-color: #150e58;
+    padding: 30px;
+    border-radius: 10px;
+    margin-right: 10px;
+    color: white;
+
+}
+
+.Section-2 .Visa-2 {
+    width: 250px;
+    height: 200px;
+    margin: 20px;
+    position: 10px;
+    transform-style: preserve-3d;
+    transition: 0.4s ease;
+    background-color: #9b0000;
+    padding: 30px;
+    border-radius: 10px;
+    margin-right: 10px;
+    color: white;
+    padding-bottom: 50PX;
+}
+
+.Section-2 .Visa-3 {
+    width: 250px;
+    height: 200px;
+    margin: 20px;
+    position: 10px;
+    transform-style: preserve-3d;
+    transition: 0.4s ease;
+    background-color: #412cff;
+    padding: 30px;
+    border-radius: 10px;
+    margin-right: 10px;
+    color: white;
+}
+
+.Section-2 .Visa:hover {
+    transform: rotateY(180deg);
+}
+
+.Section-2 .Visa-2:hover {
+    transform: rotateY(180deg);
+}
+
+.Section-2 .Visa-3:hover {
+    transform: rotateY(180deg);
+}
+
+.Section-2 .tt {
+    background-color: rgba(255, 255, 255, 0.116);
+    height: 40px;
+    padding-bottom: 10px;
+    border-radius: 10px;
+    width: 70px;
+    margin-top: 20px;
+    position: absolute;
+}
+
+.Section-2 .yy {
+    position: relative;
+    width: 30px;
+    height: 10px;
+    margin: auto;
+    margin-top: 15px;
+    padding: 3px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.288)
+}
+
+.Section-2 .fa-cc-visa {
+    background-color: #00000049;
+    margin-right: 200px;
+    margin-top: 27px;
+    padding: 14px;
+    border-radius: 10px;
+}
+
+.Section-2 .fa-cc-visa-2 {
+    background-color: #00000049;
+    margin-right: 240px;
+    margin-top: 27px;
+    padding: 14px;
+    border-radius: 10px;
+}
+
+.Section-2 .fa-cc-visa-3 {
+    background-color: #00000049;
+    margin-right: 240px;
+    margin-top: 27px;
+    padding: 14px;
+    border-radius: 10px;
+}
+
+.Section-2 .nambr {
+    font-size: 40px;
+
+}
+
+.Section-2 .بطاقه {
+    margin-top: 20px;
+}
+
+.Section-2 .kl {
+    color: #00d652;
+    padding-left: 100px;
+    position: absolute;
+}
+
+.Section-2 .تنتهي {
+
+    margin-right: 100px;
+    margin-bottom: 40px;
+    margin-top: 20px;
+}
+
+.Section-2 .WW {
+    display: flex;
+}
+
+.Section-2 .Visa-back {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    position: absolute;
+    backface-visibility: hidden;
+    top: 0;
+    left: 0;
+    transform: rotateY(180deg);
+    background-color: #0C1321;
+    border-radius: 10px;
+}
+
+.Section-2 .Visa-back-2 {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    position: absolute;
+    backface-visibility: hidden;
+    top: 0;
+    left: 0;
+    transform: rotateY(180deg);
+    background-color: #0C1321;
+    border-radius: 10px;
+}
+
+.Section-2 .Visa-back-3 {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    position: absolute;
+    backface-visibility: hidden;
+    top: 0;
+    left: 0;
+    transform: rotateY(180deg);
+    background-color: #0C1321;
+    border-radius: 10px;
+}
+
+.Section-2 .black {
+    width: 250px;
+    height: 40px;
+    background-color: black;
+    margin-top: 55px;
+    border-radius: 10px;
+    margin-right: 20px;
+
+}
+
+.Section-2 .Visa-back p {
+    color: rgba(255, 255, 255, 0.363);
+    margin-right: 20px;
+}
+
+.Section-2 .Visa-back-2 p {
+    color: rgba(255, 255, 255, 0.363);
+    margin-right: 20px;
+}
+
+.Section-2 .Visa-back-3 p {
+    color: rgba(255, 255, 255, 0.363);
+    margin-right: 20px;
+}
+
+.Section-2 .DD {
+    background-color: rgb(255, 255, 255);
+    width: 250px;
+    height: 30px;
+    border-radius: 5px;
+    margin: auto;
+}
+
+
+.Section-2 .C {
+    color: oldlace;
+    padding-right: 200px;
+}
+
+.Section-2 .fa-credit-card {
+    color: #8a00b4;
+    padding: 10px;
+    background-color: #a79ae077;
+    border-radius: 10px;
+}
+
+.Section-2 .nambar {
+    font-size: 40px;
+    border-radius: 20px;
+    width: 100px;
+    height: 0px;
+    margin-left: 100px;
+    color: white;
+    margin-right: 200px;
+}
+
+.Section-2 .namba {
+    font-size: 40px;
+    border-radius: 20px;
+    width: 100px;
+    height: 0px;
+    margin-left: 100px;
+    color: rgb(255, 255, 255);
+    margin-right: 180px;
+}
+
+.Section-2 .ترفيه {
+    color: rgb(0, 0, 0);
+    border: solid rgba(136, 87, 87, 0.178) 1px;
+    border-radius: 10px;
+    margin: auto;
+    width: 300px;
+    height: 160px;
+    background-color: #F5F6F8;
+
+}
+
+.Section-2 .ترفيه-1 {
+    color: rgb(0, 0, 0);
+    border: solid rgba(136, 87, 87, 0.178) 1px;
+    border-radius: 10px;
+    margin: auto;
+    width: 300px;
+    height: 160px;
+    background-color: #F5F6F8;
+
+}
+
+.Section-2 .ترفيه-2 {
+    color: rgb(0, 0, 0);
+    border: solid rgba(136, 87, 87, 0.178) 1px;
+    border-radius: 10px;
+    margin: auto;
+    width: 300px;
+    height: 160px;
+    background-color: #F5F6F8;
+
+}
+
+.Section-2 .ترفيه-3 {
+    color: rgb(0, 0, 0);
+    border: solid rgba(136, 87, 87, 0.178) 1px;
+    border-radius: 10px;
+    margin: auto;
+    width: 300px;
+    height: 160px;
+    background-color: #F5F6F8;
+
+}
+
+.Section-2 .ترفيه .fa-file-zipper {
+    padding: 15px;
+    background-color: rgba(255, 68, 0, 0.26);
+    color: orangered;
+    border-radius: 10px;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+.Section-2 .ترفيه-1 .fa-file-zipper {
+
+    padding: 15px;
+    background-color: #FEE2E2;
+    color: #E7000B;
+    border-radius: 10px;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+.Section-2 .ترفيه-2 .fa-heart {
+
+    padding: 15px;
+    background-color: #f700c242;
+    color: #f700c1;
+    border-radius: 10px;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+.Section-2 .ترفيه-3 .fa-cart-shopping {
+
+    padding: 15px;
+    background-color: #26b32242;
+    color: #368836;
+    border-radius: 10px;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+.Section-2 .ترفيه-2 .fd {
+    width: 210px;
+    height: 10px;
+    background-color: rgb(255, 0, 221);
+    border-radius: 10px;
+}
+
+.Section-2 .ترفيه-3 .fd {
+    width: 210px;
+    height: 10px;
+    background-color: rgb(70, 143, 68);
+    border-radius: 10px;
+}
+
+.Section-2 .SS {
+    margin-right: 53px;
+}
+
+.Section-2 .b {
+    margin-right: 230px;
+}
+
+.Section-2 .db {
+    background-color: rgba(23, 204, 77, 0.295);
+    color: rgb(44, 175, 70);
+    border-radius: 10px;
+}
+
+.Section-2 .UI {
+    background-color: rgba(255, 0, 0, 0.247);
+    color: rgb(196, 18, 18);
+    border-radius: 10px;
+}
+
+.Section-2 .PO {
+    background-color: rgba(211, 155, 0, 0.301);
+    color: rgb(168, 109, 31);
+    border-radius: 10px;
+}
+
+.Section-2 .JKJ {
+    background-color: rgba(23, 204, 77, 0.295);
+    color: rgb(44, 175, 70);
+    border-radius: 10px;
+}
+
+.Section-2 .hr {
+
+    height: 10px;
+    background-color: rgba(112, 136, 136, 0.336);
+    width: 270px;
+    margin: auto;
+    border-radius: 4px;
+
+}
+
+.Section-2 .ترفيه .fd {
+    height: 10px;
+    background-color: rgb(255, 183, 74);
+    width: 140px;
+    border-radius: 4px;
+}
+
+.Section-2 .ترفيه-1 .fd {
+
+    height: 10px;
+    background-color: rgb(255, 38, 38);
+    width: 270px;
+    border-radius: 4px;
+
+}
+
+@media screen and (max-width:640px) {
+
+    .Section-2 .lorems {
+        height: 100px;
+        display: block;
+        gap: 20px;
+
+    }
+
+    .Section-2 .lore {
+        height: 200px;
+        border-radius: 15px;
+        margin-top: 10px;
+        gap: 20px;
+        width: 330px;
+        padding: 20px;
+        border: solid 1px rgba(0, 0, 0, 0.171);
+        background-color: white;
+    }
+
+
+    .Section-2 .lo {
+        height: 350px;
+        border: solid 1px rgba(0, 0, 0, 0.164);
+        padding: 10px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        width: 350px;
+        border-radius: 15px
+    }
+
+
+
+    .Section-2 .lor {
+        height: 900px;
+        width: 340px;
+        border-radius: 20px;
+        border: solid rgba(0, 0, 0, 0.24) 1px;
+        padding: 20px;
+        margin: auto;
+    }
+
+    .Section-2 .lorem {
+
+        border: solid 1px rgba(0, 0, 0, 0.205);
+        border-radius: 10px;
+        width: 350px;
+        height: 980px;
+        padding: 10px;
+    }
+
+    .Section-2 .التفاصيل {
+        margin-right: 120px;
+    }
+
+    .Section-2 .إجمالي {
+
+        background-color: #EEF4FF;
+        height: 200px;
+        width: 300px;
+        border-radius: 10px;
+        margin: auto;
+        margin-top: 20px;
+        border: solid rgba(163, 109, 109, 0.349) 1px;
+        margin: auto;
+    }
+
+    .Section-2 .A {
+        margin-top: 0px;
+        padding-top: 10px;
+        width: 100px;
+    }
+
+    .Section-2 h2 {
+        width: 120px;
+        padding-right: 0px;
+    }
+
+    .Section-2 .المتبقي {
+        margin-right: 180px;
+        color: rgba(0, 0, 0, 0.281);
+    }
+
+    .Section-2 .color {
+        background-color: rgb(104, 104, 134);
+        height: 9px;
+        border-radius: 20px;
+        width: 250px;
+        margin: auto;
+    }
+
+    .Section-2 .blue {
+
+        background-color: #2953F3;
+        height: 9px;
+        border-radius: 10px;
+        margin-left: 30px;
+
+    }
+
+    .Section-2 .u {
+        margin-right: 200px;
+        color: #00A63E;
+    }
+
+    .Section-2 .المستخدم {
+        margin-left: 100px;
+    }
+
+    .Section-2 .التحليل {
+        margin-right: 155px;
+    }
+
+    .Section-2 .BN {
+        display: flex;
+        margin-top: 10px;
+    }
+
+    .Section-2 .NB {
+        margin-right: 100px;
+        display: flex;
+        padding-bottom: 30px;
+    }
+
+    .Section-2 .المصروفات {
+        margin-right: 70px;
+    }
+
+    .Section-2 .الأسبوع {
+        padding-bottom: 100px;
+        margin: 120px;
+        margin-bottom: 100px;
+    }
+
+    .Section-2 .re {
+        background-color: #017e31;
+        height: 100px;
+        width: 15px;
+
+    }
+
+    .Section-2 .yu {
+        background-color: #ff0000;
+        height: 50px;
+        width: 15px;
+        margin-top: 50px;
+    }
+
+    .Section-2 .dh {
+        display: flex;
+        gap: 5px;
+        margin-right: 130px;
+    }
+
+    .Section-2 .ii {
+        margin-right: 210px;
+        margin-top: 10px;
+    }
+
+    .Section-2 .ff {
+        background-color: #b7cadd;
+        border-radius: 10px;
+        border: solid 1px rgba(0, 0, 0, 0.171);
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    .Section-2 .fff {
+        background-color: #b7cadd;
+        border-radius: 10px;
+        border: solid 1px rgba(0, 0, 0, 0.171);
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    .Section-2 .ffff {
+        background-color: #b7cadd;
+        border-radius: 10px;
+        border: solid 1px rgba(0, 0, 0, 0.171);
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    .Section-2 .fa-folder {
+        color: #2f00ff;
+        padding: 10px;
+        border: solid 1px rgba(0, 0, 0, 0.164);
+        background-color: #a79ae077;
+        border-radius: 10px;
+    }
+
+    .Section-2 .fa-piggy-bank {
+        color: #00A63E;
+        padding: 10px;
+        background-color: #a79ae077;
+        border-radius: 10px;
+    }
+
+    .Section-2 .pl {
+        width: 200px;
+        margin-right: 40px;
+    }
+
+    .Section-2 .trtr {
+        margin-right: 300px;
+    }
+
+    .Section-2 .HH {
+        padding-right: 280px;
+    }
+
+    .Section-2 .Visa {
+        width: 250px;
+        height: 200px;
+        margin-top: 10px;
+        position: 10px;
+        transition: 0.4s ease;
+        background-color: #150e58;
+        border-radius: 10px;
+        margin-right: 10px;
+        color: white;
+    }
+
+    .Section-2 .Visa-2 {
+        width: 250px;
+        height: 200px;
+        position: 10px;
+        transform-style: preserve-3d;
+        transition: 0.4s ease;
+        background-color: #9b0000;
+        padding: 30px;
+        border-radius: 10px;
+        margin-right: 10px;
+        color: white;
+    }
+
+    .Section-2 .Visa-3 {
+        width: 250px;
+        height: 200px;
+        margin: 20px;
+        position: 10px;
+        transform-style: preserve-3d;
+        transition: 0.4s ease;
+        background-color: #412cff;
+        padding: 30px;
+        border-radius: 10px;
+        margin-right: 10px;
+        color: white;
+    }
+
+    .Section-2 .Visa:hover {
+        transform: rotateY(180deg);
+    }
+
+    .Section-2 .Visa-2:hover {
+        transform: rotateY(180deg);
+    }
+
+    .Section-2 .Visa-3:hover {
+        transform: rotateY(180deg);
+    }
+
+    .Section-2 .tt {
+        background-color: rgba(255, 255, 255, 0.116);
+        height: 40px;
+        padding-bottom: 10px;
+        border-radius: 10px;
+        width: 70px;
+        margin-top: 20px;
+        position: absolute;
+    }
+
+    .Section-2 .yy {
+        position: relative;
+        width: 30px;
+        height: 10px;
+        margin: auto;
+        margin-top: 15px;
+        padding: 3px;
+        border-radius: 10px;
+        background-color: rgba(255, 255, 255, 0.288)
+    }
+
+    .Section-2 .fa-cc-visa-2 {
+        background-color: #00000049;
+        margin-right: 240px;
+        margin-top: 27px;
+        padding: 14px;
+        border-radius: 10px;
+    }
+
+    .Section-2 .fa-cc-visa-2 {
+        background-color: #00000049;
+        margin-right: 240px;
+        margin-top: 27px;
+        padding: 14px;
+        border-radius: 10px;
+    }
+
+    .Section-2 .fa-cc-visa-3 {
+        background-color: #00000049;
+        margin-right: 240px;
+        margin-top: 27px;
+        padding: 14px;
+        border-radius: 10px;
+    }
+
+    .Section-2 .nambr {
+        font-size: 40px;
+    }
+
+    .Section-2 .بطاقه {
+        margin-top: 10px;
+    }
+
+    .Section-2 .تنتهي {
+        margin-right: 10px;
+        margin-bottom: 40px;
+        margin-top: 20px;
+    }
+
+    .Section-2 .WW {
+        display: flex;
+        margin-bottom: 100px;
+        gap: 70px;
+    }
+
+    .Section-2 .WWW {
+        display: flex;
+        margin-bottom: 100px;
+        gap: 40px;
+    }
+
+
+    .Section-2 .Visa-back {
+        width: 100%;
+        height: 100%;
+        border-radius: 20px;
+        position: absolute;
+        backface-visibility: hidden;
+        top: 0;
+        left: 0;
+        transform: rotateY(180deg);
+        background-color: #0C1321;
+        border-radius: 10px;
+    }
+
+    .Section-2 .Visa-back-2 {
+        width: 100%;
+        height: 100%;
+        border-radius: 20px;
+        position: absolute;
+        backface-visibility: hidden;
+        top: 0;
+        left: 0;
+        transform: rotateY(180deg);
+        background-color: #0C1321;
+        border-radius: 10px;
+    }
+
+    .Section-2 .Visa-back-3 {
+        width: 100%;
+        height: 100%;
+        border-radius: 20px;
+        position: absolute;
+        backface-visibility: hidden;
+        top: 0;
+        left: 0;
+        transform: rotateY(180deg);
+        background-color: #0C1321;
+        border-radius: 10px;
+    }
+
+    .Section-2 .black {
+        width: 250px;
+        height: 40px;
+        background-color: black;
+        margin-top: 55px;
+        border-radius: 10px;
+        margin-right: 20px;
+
+    }
+
+
+    .Section-2 .Visa-back p {
+        color: rgba(255, 255, 255, 0.363);
+    }
+
+    .Section-2 .Visa-back-2 p {
+        color: rgba(255, 255, 255, 0.363);
+
+    }
+
+    .Section-2 .DD {
+        background-color: rgb(255, 255, 255);
+        width: 250px;
+        height: 30px;
+        border-radius: 5px;
+        margin: auto;
+    }
+
+    .Section-2 .RR {
+        margin-top: 10px;
+    }
+
+    .Section-2 .C {
+        color: oldlace;
+        padding-right: 200px;
+    }
+
+    .Section-2 .nambar {
+        font-size: 40px;
+        border-radius: 20px;
+        width: 100px;
+        height: 0px;
+        margin-left: 100px;
+        color: white;
+        margin-right: 200px;
+    }
+
+    .Section-2 .ترفيه {
+        color: rgb(0, 0, 0);
+        border: solid rgba(136, 87, 87, 0.178) 1px;
+        border-radius: 10px;
+        margin: auto;
+        width: 300px;
+        height: 160px;
+        background-color: #F5F6F8;
+    }
+
+    .Section-2 .ترفيه-1 {
+        color: rgb(0, 0, 0);
+        border: solid rgba(136, 87, 87, 0.178) 1px;
+        border-radius: 10px;
+        margin: auto;
+        width: 300px;
+        height: 160px;
+        background-color: #F5F6F8;
+
+    }
+
+    .Section-2 .ترفيه .fa-file-zipper {
+
+        padding: 15px;
+        background-color: rgba(255, 68, 0, 0.26);
+        color: orange;
+        border-radius: 10px;
+        margin-left: 10px;
+    }
+
+    .Section-2 .ترفيه-1 .fa-file-zipper {
+
+        padding: 15px;
+        border-radius: 10px;
+        margin-left: 10px;
+    }
+
+    .Section-2 .ترفيه-2 .fa-file-zipper {
+
+        padding: 15px;
+        border-radius: 10px;
+        margin-left: 10px;
+    }
+
+    .Section-2 .ترفيه-3 .fa-file-zipper {
+
+        padding: 15px;
+        border-radius: 10px;
+        margin-left: 10px;
+    }
+
+    .Section-2 .fa-credit-card {
+        color: #8a00b4;
+        padding: 10px;
+        background-color: #a79ae077;
+        border-radius: 10px;
+    }
+
+
+    .Section-2 .SS {
+        margin-right: 53px;
+    }
+
+    .Section-2 .b {
+
+        margin: auto;
+        margin-right: 230px;
+    }
+
+    .Section-2 .db {
+        background-color: rgba(34, 178, 41, 0.164);
+        color: green;
+        width: 20px;
+        height: 10px;
+        padding-bottom: 5px;
+        padding-top: 5px;
+        padding-left: 5px;
+        padding-right: 5px;
+        border-radius: 10px;
+    }
+
+    .Section-2 .hr {
+
+        height: 10px;
+        background-color: rgba(112, 136, 136, 0.336);
+        width: 270px;
+        margin: auto;
+        border-radius: 4px;
+
+    }
+
+    .Section-2 .ترفيه .fd {
+
+        height: 10px;
+        background-color: rgb(133, 80, 0);
+        width: 220px;
+        border-radius: 4px;
+
+    }
+}
+
+@media screen and (min-width:768px) and (max-width:1024px) {
+
+    .Section-2 .lorems {
+        height: 100px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr;
+        gap: 20px;
+    }
+
+    .Section-2 .lore {
+        height: 200px;
+        border-radius: 15px;
+        grid-column: 2;
+        grid-row: 1;
+        gap: 20px;
+        width: 350px;
+        padding: 20px;
+        border: solid 1px rgba(0, 0, 0, 0.171);
+        background-color: white;
+    }
+
+    .Section-2 .lo {
+        height: 350px;
+        border-radius: 15px;
+        grid-column: 2;
+        grid-row: 2;
+        border: solid 1px rgba(0, 0, 0, 0.164);
+        padding: 10px;
+        margin-bottom: 200px;
+    }
+
+    .Section-2 .lor {
+        height: 900px;
+        width: 340px;
+        border-radius: 20px;
+        border: solid rgba(0, 0, 0, 0.24) 1px;
+        padding: 20px;
+        display: block;
+        background-color: red
+    }
+
+    .Section-2 .lorem {
+        background-color: rgb(255, 255, 255);
+        height: 400px;
+        grid-column: 1;
+        grid-row: 1 /span 2;
+        border: solid 1px rgba(0, 0, 0, 0.205);
+        border-radius: 10px;
+        width: 330px;
+        height: 980px;
+        padding: 10px;
+    }
+
+    .Section-2 .التفاصيل {
+        margin-right: 120px;
+    }
+
+    .Section-2 .إجمالي {
+
+        background-color: #EEF4FF;
+        height: 200px;
+        width: 300px;
+        border-radius: 10px;
+        margin: auto;
+        margin-top: 20px;
+        border: solid rgba(163, 109, 109, 0.349) 1px;
+        margin: auto;
+    }
+
+    .Section-2 .A {
+        margin-top: 0px;
+        padding-top: 10px;
+        width: 100px;
+    }
+
+    .Section-2 h2 {
+        width: 120px;
+        padding-right: 0px;
+    }
+
+    .Section-2 .المتبقي {
+        margin-right: 180px;
+        color: rgba(0, 0, 0, 0.281);
+    }
+
+    .Section-2 .color {
+        background-color: rgb(104, 104, 134);
+        height: 9px;
+        border-radius: 20px;
+        width: 250px;
+        margin: auto;
+    }
+
+    .Section-2 .blue {
+
+        background-color: #2953F3;
+        height: 9px;
+        border-radius: 10px;
+        margin-left: 30px;
+
+    }
+
+    .Section-2 .u {
+        margin-right: 200px;
+        color: #00A63E;
+    }
+
+    .Section-2 .المستخدم {
+        margin-left: 100px;
+    }
+
+    .Section-2 .التحليل {
+        margin-right: 160px;
+    }
+
+    .Section-2 .BN {
+        display: flex;
+        margin-top: 10px;
+    }
+
+    .Section-2 .NB {
+        margin-right: 100px;
+        display: flex;
+        padding-bottom: 30px;
+    }
+
+    .Section-2 .المصروفات {
+        margin-right: 70px;
+    }
+
+    .Section-2 .الأسبوع {
+        padding-bottom: 100px;
+        margin: 120px;
+        margin-bottom: 100px;
+    }
+
+    .Section-2 .re {
+        background-color: #017e31;
+        height: 100px;
+        width: 15px;
+
+    }
+
+    .Section-2 .yu {
+        background-color: #ff0000;
+        height: 50px;
+        width: 15px;
+        margin-top: 50px;
+    }
+
+    .Section-2 .dh {
+        display: flex;
+        gap: 5px;
+        margin-right: 130px;
+    }
+
+    .Section-2 .ii {
+        margin-right: 150px;
+        margin-top: 10px;
+    }
+
+    .Section-2 .ff {
+        background-color: #b7cadd;
+        border-radius: 10px;
+        border: solid 1px rgba(0, 0, 0, 0.171);
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    .Section-2 .fff {
+        background-color: #b7cadd;
+        border-radius: 10px;
+        border: solid 1px rgba(0, 0, 0, 0.171);
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    .Section-2 .ffff {
+        background-color: #b7cadd;
+        border-radius: 10px;
+        border: solid 1px rgba(0, 0, 0, 0.171);
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    .Section-2 .fa-folder {
+        color: #2f00ff;
+        padding: 10px;
+        border: solid 1px rgba(0, 0, 0, 0.164);
+        background-color: #a79ae077;
+        border-radius: 10px;
+    }
+
+    .Section-2 .fa-piggy-bank {
+        color: #00A63E;
+        padding: 10px;
+        background-color: #a79ae077;
+        border-radius: 10px;
+    }
+
+    .Section-2 .pl {
+        width: 200px;
+        margin-right: 40px;
+    }
+
+    .Section-2 .trtr {
+        margin-right: 300px;
+    }
+
+    .Section-2 .Visa {
+        width: 250px;
+        height: 200px;
+        margin-top: 10px;
+        position: 10px;
+        transition: 0.4s ease;
+        background-color: #150e58;
+        border-radius: 10px;
+        margin-right: 10px;
+        color: white;
+    }
+
+    .Section-2 .Visa-2 {
+        width: 250px;
+        height: 200px;
+        position: 10px;
+        transform-style: preserve-3d;
+        transition: 0.4s ease;
+        background-color: #9b0000;
+        border-radius: 10px;
+        margin-right: 10px;
+        color: white;
+    }
+
+    .Section-2 .Visa-3 {
+        width: 250px;
+        height: 200px;
+        margin: 20px;
+        position: 10px;
+        transform-style: preserve-3d;
+        transition: 0.4s ease;
+        background-color: #412cff;
+        padding: 30px;
+        border-radius: 10px;
+        margin-right: 10px;
+        color: white;
+    }
+
+    .Section-2 .Visa:hover {
+        transform: rotateY(180deg);
+    }
+
+    .Section-2 .Visa-2:hover {
+        transform: rotateY(180deg);
+    }
+
+    .Section-2 .Visa-3:hover {
+        transform: rotateY(180deg);
+    }
+
+    .Section-2 .tt {
+        background-color: rgba(255, 255, 255, 0.116);
+        height: 40px;
+        padding-bottom: 10px;
+        border-radius: 10px;
+        width: 70px;
+        margin-top: 20px;
+        position: absolute;
+    }
+
+    .Section-2 .yy {
+        position: relative;
+        width: 30px;
+        height: 10px;
+        margin: auto;
+        margin-top: 15px;
+        padding: 3px;
+        border-radius: 10px;
+        background-color: rgba(255, 255, 255, 0.288)
+    }
+
+    .Section-2 .fa-cc-visa-2 {
+        background-color: #00000049;
+        margin-right: 240px;
+        margin-top: 27px;
+        padding: 14px;
+        border-radius: 10px;
+    }
+
+    .Section-2 .fa-cc-visa-2 {
+        background-color: #00000049;
+        margin-right: 240px;
+        margin-top: 27px;
+        padding: 14px;
+        border-radius: 10px;
+    }
+
+    .Section-2 .fa-cc-visa-3 {
+        background-color: #00000049;
+        margin-right: 240px;
+        margin-top: 27px;
+        padding: 14px;
+        border-radius: 10px;
+    }
+
+    .Section-2 .nambr {
+        font-size: 40px;
+    }
+
+    .Section-2 .بطاقه {
+        margin-top: 20px;
+    }
+
+    .Section-2 .تنتهي {
+        margin-right: 100px;
+        margin-bottom: 40px;
+        margin-top: 20px;
+    }
+
+    .Section-2 .تنتهيa {
+        margin-right: 240px;
+        margin-bottom: 40px;
+        margin-top: 20px;
+    }
+
+    .Section-2 .WW {
+        display: flex;
+        height: 70px;
+    }
+
+    .Section-2 .Visa-back {
+        width: 100%;
+        height: 100%;
+        border-radius: 20px;
+        position: absolute;
+        backface-visibility: hidden;
+        top: 0;
+        left: 0;
+        transform: rotateY(180deg);
+        background-color: #0C1321;
+        border-radius: 10px;
+    }
+
+    .Section-2 .Visa-back-2 {
+        width: 100%;
+        height: 100%;
+        border-radius: 20px;
+        position: absolute;
+        backface-visibility: hidden;
+        top: 0;
+        left: 0;
+        transform: rotateY(180deg);
+        background-color: #0C1321;
+        border-radius: 10px;
+    }
+
+    .Section-2 .black {
+        width: 280px;
+        height: 40px;
+        margin-top: 20px;
+        background-color: black;
+        margin: auto;
+        margin-top: 45px;
+        border-radius: 10px;
+
+    }
+
+    .Section-2 .Visa-back p {
+        color: rgba(255, 255, 255, 0.363);
+
+    }
+
+    .Section-2 .Visa-back-2 p {
+        color: rgba(255, 255, 255, 0.363);
+
+    }
+
+    .Section-2 .DD {
+        background-color: rgb(255, 255, 255);
+        width: 280px;
+        height: 40px;
+        margin: auto;
+        border-radius: 10px;
+    }
+
+    .Section-2 .RR {
+        margin-top: 10px;
+    }
+
+    .Section-2 .C {
+        color: oldlace;
+        padding-right: 200px;
+    }
+
+    .Section-2 .nambar {
+        font-size: 40px;
+        width: 100px;
+        color: white;
+        background-color: gold;
+        margin-right: 200px;
+    }
+
+    .Section-2 .ترفيه {
+        color: rgb(0, 0, 0);
+        border: solid rgba(136, 87, 87, 0.178) 1px;
+        border-radius: 10px;
+        margin: auto;
+        width: 300px;
+        height: 160px;
+        background-color: #F5F6F8;
+    }
+
+    .Section-2 .ترفيه-1 {
+        color: rgb(0, 0, 0);
+        border: solid rgba(136, 87, 87, 0.178) 1px;
+        border-radius: 10px;
+        margin: auto;
+        width: 300px;
+        height: 160px;
+        background-color: #F5F6F8;
+
+    }
+
+    .Section-2 .ترفيه .fa-file-zipper {
+
+        padding: 15px;
+        background-color: rgba(255, 68, 0, 0.26);
+        color: orange;
+        border-radius: 10px;
+        margin-left: 10px;
+    }
+
+    .Section-2 .ترفيه-1 .fa-file-zipper {
+
+        padding: 15px;
+        border-radius: 10px;
+        margin-left: 10px;
+    }
+
+    .Section-2 .ترفيه-2 .fa-file-zipper {
+
+        padding: 15px;
+        border-radius: 10px;
+        margin-left: 10px;
+    }
+
+    .Section-2 .ترفيه-3 .fa-file-zipper {
+
+        padding: 15px;
+        border-radius: 10px;
+        margin-left: 10px;
+    }
+
+    .Section-2 .fa-credit-card {
+        color: #8a00b4;
+        padding: 10px;
+        background-color: #a79ae077;
+        border-radius: 10px;
+    }
+
+
+    .Section-2 .SS {
+        margin-right: 53px;
+    }
+
+
+    .Section-2 .b {
+
+        margin: auto;
+        margin-right: 230px;
+    }
+
+    .Section-2 .db {
+        background-color: rgba(34, 178, 41, 0.164);
+        color: green;
+        width: 20px;
+        height: 10px;
+        padding-bottom: 5px;
+        padding-top: 5px;
+        padding-left: 5px;
+        padding-right: 5px;
+        border-radius: 10px;
+    }
+
+
+    .Section-2 .hr {
+
+        height: 10px;
+        background-color: rgba(112, 136, 136, 0.336);
+        width: 270px;
+        margin: auto;
+        border-radius: 4px;
+
+    }
+
+    .Section-2 .ترفيه .fd {
+
+        height: 10px;
+        background-color: rgb(133, 80, 0);
+        width: 220px;
+        border-radius: 4px;
+
+    }
+
+
+}
+
+@media screen and (min-width:1024px) and (max-width:1280px) {
+
+    .Section-2 .lorems {
+        height: 100px;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 20px;
+    }
+
+    .Section-2 .lore {
+        height: 200px;
+        border-radius: 15px;
+        grid-column: 2;
+        grid-row: 1;
+        gap: 20px;
+        width: 280px;
+        padding: 20px;
+        border: solid 1px rgba(0, 0, 0, 0.171);
+        background-color: white;
+    }
+
+    .Section-2 .lo {
+        height: 350px;
+        border-radius: 15px;
+        grid-column: 2;
+        grid-row: 2;
+        border: solid 1px rgba(0, 0, 0, 0.164);
+        padding: 10px;
+        margin-bottom: 200px;
+    }
+
+    .Section-2 .lor {
+        height: 900px;
+        grid-column: 3;
+        grid-row: 1 / span 2;
+        width: 330px;
+        border-radius: 20px;
+        border: solid rgba(0, 0, 0, 0.24) 1px;
+        padding: 20px;
+    }
+
+    .Section-2 .lorem {
+        background-color: rgb(255, 255, 255);
+        grid-column: 1;
+        grid-row: 1 /span 2;
+        border: solid 1px rgba(0, 0, 0, 0.205);
+        border-radius: 10px;
+        width: 330px;
+        height: 980px;
+        padding: 10px;
+    }
+
+    .Section-2 .التفاصيل {
+        margin-right: 120px;
+    }
+
+    .Section-2 .إجمالي {
+
+        background-color: #EEF4FF;
+        height: 200px;
+        width: 300px;
+        border-radius: 10px;
+        margin: auto;
+        margin-top: 20px;
+        border: solid rgba(163, 109, 109, 0.349) 1px;
+        margin: auto;
+    }
+
+    .Section-2 .A {
+        margin-top: 0px;
+        padding-top: 10px;
+        width: 100px;
+    }
+
+    .Section-2 h2 {
+        width: 120px;
+        padding-right: 0px;
+    }
+
+    .Section-2 .المتبقي {
+        margin-right: 180px;
+        color: rgba(0, 0, 0, 0.281);
+    }
+
+    .Section-2 .color {
+        background-color: rgb(104, 104, 134);
+        height: 9px;
+        border-radius: 20px;
+        width: 250px;
+        margin: auto;
+    }
+
+    .Section-2 .blue {
+
+        background-color: #2953F3;
+        height: 9px;
+        border-radius: 10px;
+        margin-left: 30px;
+
+    }
+
+    .Section-2 .u {
+        margin-right: 200px;
+        color: #00A63E;
+    }
+
+    .Section-2 .المستخدم {
+        margin-left: 100px;
+    }
+
+    .Section-2 .التحليل {
+        margin-right: 100px;
+    }
+
+    .Section-2 .BN {
+        display: flex;
+        margin-top: 10px;
+    }
+
+    .Section-2 .NB {
+        margin-right: 100px;
+        display: flex;
+        padding-bottom: 30px;
+    }
+
+    .Section-2 .المصروفات {
+        margin-right: 70px;
+    }
+
+    .Section-2 .الأسبوع {
+        padding-bottom: 100px;
+        margin: 120px;
+        margin-bottom: 100px;
+    }
+
+    .Section-2 .re {
+        background-color: #017e31;
+        height: 100px;
+        width: 15px;
+    }
+
+    .Section-2 .yu {
+        background-color: #ff0000;
+        height: 50px;
+        width: 15px;
+        margin-top: 50px;
+    }
+
+    .Section-2 .dh {
+        display: flex;
+        gap: 5px;
+        margin-right: 130px;
+    }
+
+    .Section-2 .ii {
+        margin-right: 160px;
+        margin-top: 10px;
+    }
+
+    .Section-2 .ff {
+        background-color: #b7cadd;
+        border-radius: 10px;
+        border: solid 1px rgba(0, 0, 0, 0.171);
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    .Section-2 .fff {
+        background-color: #b7cadd;
+        border-radius: 10px;
+        border: solid 1px rgba(0, 0, 0, 0.171);
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    .Section-2 .ffff {
+        background-color: #b7cadd;
+        border-radius: 10px;
+        border: solid 1px rgba(0, 0, 0, 0.171);
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    .Section-2 .fa-folder {
+        color: #2f00ff;
+        padding: 10px;
+        border: solid 1px rgba(0, 0, 0, 0.164);
+        background-color: #a79ae077;
+        border-radius: 10px;
+    }
+
+    .Section-2 .fa-piggy-bank {
+        color: #00A63E;
+        padding: 10px;
+        background-color: #a79ae077;
+        border-radius: 10px;
+    }
+
+
+    .Section-2 .pl {
+        width: 200px;
+        margin-right: 40px;
+    }
+
+    .Section-2 .trtr {
+        margin-right: 300px;
+    }
+
+    .Section-2 .HH {
+        padding-right: 220px;
+    }
+
+    .Section-2 .Visa {
+        width: 250px;
+        height: 200px;
+        perspective: 1000px;
+        margin: 20px;
+        margin-top: 10px;
+        position: 10px;
+        transform-style: preserve-3d;
+        transition: 0.4s ease;
+        background-color: #150e58;
+        padding: 30px;
+        border-radius: 10px;
+        margin-right: 10px;
+        color: white;
+
+    }
+
+    .Section-2 .Visa-2 {
+        width: 250px;
+        height: 200px;
+        margin: 20px;
+        position: 10px;
+        transform-style: preserve-3d;
+        transition: 0.4s ease;
+        background-color: #9b0000;
+        padding: 30px;
+        border-radius: 10px;
+        margin-right: 10px;
+        color: white;
+        padding-bottom: 50PX;
+    }
+
+    .Section-2 .Visa-3 {
+        width: 250px;
+        height: 200px;
+        margin: 20px;
+        position: 10px;
+        transform-style: preserve-3d;
+        transition: 0.4s ease;
+        background-color: #412cff;
+        padding: 30px;
+        border-radius: 10px;
+        margin-right: 10px;
+        color: white;
+    }
+
+    .Section-2 .Visa-2:hover {
+        transform: rotateY(180deg);
+    }
+
+    .Section-2 .Visa-3:hover {
+        transform: rotateY(180deg);
+    }
+
+    .Section-2 .tt {
+        background-color: rgba(255, 255, 255, 0.116);
+        height: 40px;
+        padding-bottom: 10px;
+        border-radius: 10px;
+        width: 70px;
+        margin-top: 20px;
+        position: absolute;
+    }
+
+    .Section-2 .yy {
+        position: relative;
+        width: 30px;
+        height: 10px;
+        margin: auto;
+        margin-top: 15px;
+        padding: 3px;
+        border-radius: 10px;
+        background-color: rgba(255, 255, 255, 0.288)
+    }
+
+    .Section-2 .fa-cc-visa-2 {
+        background-color: #00000049;
+        margin-right: 240px;
+        margin-top: 27px;
+        padding: 14px;
+        border-radius: 10px;
+    }
+
+    .Section-2 .fa-cc-visa-3 {
+        background-color: #00000049;
+        margin-right: 240px;
+        margin-top: 27px;
+        padding: 14px;
+        border-radius: 10px;
+    }
+
+    .Section-2 .nambr {
+        font-size: 40px;
+    }
+
+    .Section-2 .بطاقه {
+        margin-top: 20px;
+    }
+
+    .Section-2 .تنتهي {
+
+        margin-right: 100px;
+        margin-bottom: 40px;
+        margin-top: 20px;
+    }
+
+    .Section-2 .WW {
+        display: flex;
+        height: 70px;
+    }
+
+    .Section-2 .Visa-back-2 {
+        width: 100%;
+        height: 100%;
+        border-radius: 20px;
+        position: absolute;
+        backface-visibility: hidden;
+        top: 0;
+        left: 0;
+        transform: rotateY(180deg);
+        background-color: #0C1321;
+        border-radius: 10px;
+    }
+
+    .Section-2 .black {
+        width: 230px;
+        height: 40px;
+        margin-top: 30px;
+        background-color: black;
+        margin: auto;
+        margin-top: 45px;
+        border-radius: 10px;
+
+    }
+
+    .Section-2 .Visa-back p {
+        color: rgba(255, 255, 255, 0.363);
+
+    }
+
+    .Section-2 .Visa-back-2 p {
+        color: rgba(255, 255, 255, 0.363);
+
+    }
+
+    .Section-2 .DD {
+        background-color: rgb(255, 255, 255);
+        width: 230px;
+        height: 40px;
+        margin: auto;
+        border-radius: 10px;
+    }
+
+    .Section-2 .RR {
+        margin-top: 10px;
+    }
+
+    .Section-2 .C {
+        color: oldlace;
+        padding-right: 200px;
+    }
+
+    .Section-2 .nambar {
+        padding-bottom: 60px;
+        font-size: 40px;
+        color: white;
+    }
+
+    .Section-2 .ترفيه {
+        color: rgb(0, 0, 0);
+        border: solid rgba(136, 87, 87, 0.178) 1px;
+        border-radius: 10px;
+        margin: auto;
+        width: 300px;
+        height: 160px;
+        background-color: #F5F6F8;
+    }
+
+    .Section-2 .ترفيه-1 {
+        color: rgb(0, 0, 0);
+        border: solid rgba(136, 87, 87, 0.178) 1px;
+        border-radius: 10px;
+        margin: auto;
+        width: 300px;
+        height: 160px;
+        background-color: #F5F6F8;
+
+    }
+
+    .Section-2 .ترفيه .fa-file-zipper {
+        padding: 15px;
+        background-color: rgba(255, 68, 0, 0.26);
+        color: orange;
+        border-radius: 10px;
+        margin-left: 10px;
+    }
+
+    .Section-2 .ترفيه-1 .fa-file-zipper {
+        padding: 15px;
+        border-radius: 10px;
+        margin-left: 10px;
+    }
+
+    .Section-2 .ترفيه-2 .fa-file-zipper {
+        padding: 15px;
+        border-radius: 10px;
+        margin-left: 10px;
+    }
+
+    .Section-2 .ترفيه-3 .fa-file-zipper {
+        padding: 15px;
+        border-radius: 10px;
+        margin-left: 10px;
+    }
+
+    .Section-2 .fa-credit-card {
+        color: #8a00b4;
+        padding: 10px;
+        background-color: #a79ae077;
+        border-radius: 10px;
+    }
+
+
+    .Section-2 .SS {
+        margin-right: 53px;
+    }
+
+    .Section-2 .b {
+
+        margin: auto;
+        margin-right: 230px;
+    }
+
+    .Section-2 .db {
+        background-color: rgba(34, 178, 41, 0.164);
+        color: green;
+        width: 20px;
+        height: 10px;
+        padding-bottom: 5px;
+        padding-top: 5px;
+        padding-left: 5px;
+        padding-right: 5px;
+        border-radius: 10px;
+    }
+
+    .Section-2 .hr {
+        height: 10px;
+        background-color: rgba(112, 136, 136, 0.336);
+        width: 270px;
+        margin: auto;
+        border-radius: 4px;
+    }
+
+    .Section-2 .ترفيه .fd {
+        height: 10px;
+        background-color: rgb(133, 80, 0);
+        width: 220px;
+        border-radius: 4px;
+    }
+}
+
+/* end-Section-2 */
